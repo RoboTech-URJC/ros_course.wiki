@@ -1,6 +1,6 @@
-new workspace: `mkdir -p catkin_ws/src`
+- new workspace: `mkdir -p catkin_ws/src`
 
-new ROS package: `catkin_create_pkg [name_package]`
+- new ROS package: `catkin_create_pkg [name_package]`
 
 <br>
 
