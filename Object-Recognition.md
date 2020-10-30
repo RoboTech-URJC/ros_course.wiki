@@ -33,7 +33,7 @@ You will have to install NVIDIA CUDA (software for development code for NVIDIA G
 more info about darknetROS YOLO: [YOLO GITHUB](https://github.com/leggedrobotics/darknet_ros)
 
 
-**CAMERA**
+**KOBUKI CAMERA**
 
 install camera driver: `sudo apt install ros-melodic-ucv-camera`. this allows you to use all different kinds of cameras as well as the webcam camera of your laptop
 
