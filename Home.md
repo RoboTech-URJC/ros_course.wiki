@@ -6,7 +6,12 @@ In this repo we are going to talk about **ROS**
 
 What is ROS: Robotics Operating System is a compendium of libraries and and tools supported by Open Robotics, which allow us to create sophisticated software for all kind of Robots and manned and unmanned vehicles.
 
-ROS Wiki: http://wiki.ros.org.
+Setup your workspace, write on your .bashrc:
+`source /apt/ros/[ros_distro]/setup.bash`
+`source ~/[workspace]/devel/setup.bash`
+
+
+Don't hesitate to visit the real source of wisdom ROS Wiki: http://wiki.ros.org.
 
 
 
