@@ -6,6 +6,6 @@ new ROS package: `catkin_create_pkg [name_package]`
 
 ## Compilation
 
-normal compilation of a work space: `catkin_make`
+Regular compilation of a workspace: `catkin_make`
 
-deeply compilation with only one thread: `catkin_make -j 1`
+Deep compilation with only one thread (recommended when you add a new package to your ws): `catkin_make -j 1`
