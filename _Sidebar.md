@@ -1,4 +1,4 @@
-**ROS WIKI**
+**ROS BASIC WIKI**
 
 * [Home](https://github.com/RoboTech-URJC/ros_course/wiki)
 * [Basic Concepts](https://github.com/RoboTech-URJC/ros_course/wiki/Basic-concepts)
