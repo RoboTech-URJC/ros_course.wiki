@@ -1,3 +1,13 @@
+
+## Setup the envionment (noetic)
+
+1.- inside your workspace: `cd tb3_sim/models`
+
+2.- `pwd` -> this is the path of the models copy this path and paste in the next step
+
+3.- `export [path of the models]`
+
+
 **GAZEBO**
 
 Gazebo is an open source simulator, integrated in ROS packages:
