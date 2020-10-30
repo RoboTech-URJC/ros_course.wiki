@@ -9,6 +9,7 @@ What is ROS: Robotics Operating System is a compendium of libraries and and tool
 Setup your workspace, write on your .bashrc:
 
 `source /apt/ros/[ros_distro]/setup.bash`
+
 `source ~/[workspace]/devel/setup.bash`
 
 
